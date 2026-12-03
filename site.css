@@ -448,3 +448,10 @@ h1::first-letter,h2::first-letter,h3::first-letter,h4::first-letter,.eq-grid b::
 @media (max-width:380px){.hero h1{font-size:34px}}
 
 .svc-cols{grid-template-columns:1fr}
+
+/* lighter weights */
+h1,h2,h3,h4{font-weight:600}.hero h1,.phead h1{font-weight:700}
+.proof h2,.svc-tx h2,.hub-h,.man-in h2{font-weight:600}
+.proofs li b,.eq-grid b,.card li b,.modes b,.facts b{font-weight:500}
+.btn,.svc-more a,.spec a,.tile .more,.svc-b .more,.proof-note a,footer h5,label{font-weight:500}
+.svc-cols h3{font-weight:500}
