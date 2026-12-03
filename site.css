@@ -446,3 +446,5 @@ h1::first-letter,h2::first-letter,h3::first-letter,h4::first-letter,.eq-grid b::
 @media (max-width:820px){.inst,.proof-in{grid-template-columns:1fr;gap:28px}.proof-in>div,.inst>div{padding-right:0}.inst-f{aspect-ratio:16/10}.band-f{width:72px;height:72px}}
 @media (max-width:640px){footer li a{display:inline-flex;align-items:center;min-height:44px}.brand{display:inline-flex;align-items:center;min-height:44px}}
 @media (max-width:380px){.hero h1{font-size:34px}}
+
+.svc-cols{grid-template-columns:1fr}
