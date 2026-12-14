@@ -6,7 +6,7 @@
 
 - [Accueil](https://trexon.tn/): domaines d'intervention et schéma unifilaire type d'un poste HTB/HTA
 - [Prestations](https://trexon.tn/prestations.html): études d'exécution, tableaux électriques, montage de postes AIS et GIS, maintenance, essais de protection, contrôle-commande IEC 61850
-- [Références](https://trexon.tn/realisations.html): ouvrages réalisés pour des industriels, des exploitants et des entreprises générales
+- [Références](https://trexon.tn/realisations.html): ouvrages réalisés pour des industriels, des exploitants et des entreprises générales, dont la réhabilitation d'un poste HTA 30/6 kV d'un centre de traitement d'hydrocarbures (remplacement de TC, essais des protections 87T et 50/51, disjoncteurs SF6)
 - [Société](https://trexon.tn/societe.html): organisation, engagements, secteurs d'activité
 - [Contact](https://trexon.tn/contact.html): demande d'intervention ou de devis, contact@trexon.tn
 
